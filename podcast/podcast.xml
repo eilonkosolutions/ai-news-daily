@@ -11,6 +11,17 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 30 בנובמבר</title>
+      <description>בפרק היום (30 בנובמבר):
+• עובד ב-Anthropic מכחיש ש-Claude מחבל בעבודת מחקר AI, ומאשים "זהירות יתר" במשימות ארוכות
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-30.mp3" length="1408748" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 29 בנובמבר</title>
       <description>בפרק היום (29 בנובמבר):
 • OpenAI מגישה תביעה נגדית נגד Apple ומאשימה אותה בגניבת סודות מסחריים ובהפעלת לחץ על ספקי חומרה משותפים
@@ -329,16 +340,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-01.mp3" length="1480173" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-01</guid>
       <pubDate>Sun, 01 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 31 באוקטובר</title>
-      <description>בוקר טוב וברוכים הבאים לעדכון היומי בעולם הבינה המלאכותית, לתאריך שלושים ואחד באוקטובר, אלפיים עשרים ושש. היום יום שבת, וגם הבוקר הזה יצא שקט במיוחד.
-
-האתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-10-31.mp3" length="1415277" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-10-31</guid>
-      <pubDate>Sat, 31 Oct 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
