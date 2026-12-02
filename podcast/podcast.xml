@@ -11,6 +11,18 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 2 בדצמבר</title>
+      <description>בפרק היום (2 בדצמבר):
+• Amazon משיקה את Ergo, מודל משקלים פתוחים בן 1.1 טריליון פרמטרים שנבנה לסוכני קוד
+• Anthropic: מודל Claude שטרם שוחרר מצא מתקפה קוונטית תיאורטית על הצפנת סריגים פוסט-קוונטית
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-02.mp3" length="1455596" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 1 בדצמבר</title>
       <description>בפרק היום (1 בדצמבר):
 • Anthropic דוחה את האימון המקדים של המודל הבא שלה לינואר, ו-Amodei קורא לחוקים שיווסתו את קצב החזית
@@ -331,16 +343,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-03.mp3" length="1372653" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-03</guid>
       <pubDate>Tue, 03 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 2 בנובמבר</title>
-      <description>בוקר טוב וברוכים הבאים לעדכון היומי בעולם הבינה המלאכותית, לתאריך שני בנובמבר, אלפיים עשרים ושש. גם היום יצא יום שקט, בלי התפתחויות חדשות שעברו את הרף שלנו.
-
-האתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-02.mp3" length="1516653" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
