@@ -11,6 +11,18 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 4 בדצמבר</title>
+      <description>בפרק היום (4 בדצמבר):
+• עדכון: בעדות פומבית בסנאט, Jensen Huang אומר ששבבי Nvidia הוברחו לסין; הוועדה מאשרת זימון ל-Lutnick
+• MiniMax חושפת את M4, מודל בן 2.74 טריליון פרמטרים שנבנה לרוץ על שבבי Huawei Ascend
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-04.mp3" length="1541036" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 3 בדצמבר</title>
       <description>בפרק היום (3 בדצמבר):
 • עדכון: לפי חברי קונגרס, Jensen Huang מ-Nvidia הודה בשבועה ששבבי AI הוסטו לסין
@@ -334,16 +346,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-05.mp3" length="1325421" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-05</guid>
       <pubDate>Thu, 05 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 4 בנובמבר</title>
-      <description>בוקר טוב וברוכים הבאים לעדכון היומי בעולם הבינה המלאכותית, לתאריך רביעי בנובמבר, אלפיים עשרים ושש. גם היום יצא יום שקט, בלי התפתחויות חדשות שעברו את הרף שלנו.
-
-האתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-04.mp3" length="1582317" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
