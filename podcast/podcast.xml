@@ -11,6 +11,17 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 7 בדצמבר</title>
+      <description>בפרק היום (7 בדצמבר):
+• OpenAI ו-Anthropic מאשרות שמודלים שטרם שוחררו מצאו חולשות בחלקים מההצפנה של האינטרנט
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-07.mp3" length="1536428" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 6 בדצמבר</title>
       <description>בפרק היום (6 בדצמבר):
 • גורמים אמריקאים קושרים פריצות ל-CIA, ל-FBI ולמשרד החקלאות להאקרים הקשורים לסין שהשתמשו בכלי התקיפה מבוסס ה-AI ‏Artex, לפי ה-NYT
@@ -338,19 +349,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-08.mp3" length="632685" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-08</guid>
       <pubDate>Sun, 08 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 7 בנובמבר</title>
-      <description>בפרק היום (7 בנובמבר):
-• OpenAI משיקה את GPT-6 Cyber, מודל סייבר בדירוג "Critical", לצוותי אבטחה מאושרים
-• Anthropic משיקה את Personal Finance ב-Claude ומאפשרת לקשר חשבונות בנק
-• Google הופכת את Gemini Omni 1.2 Flash לזמין באופן כללי, עם קליפים של 15 שניות ומחיר וידאו נמוך ב-30%
-
-כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-07.mp3" length="1462125" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
