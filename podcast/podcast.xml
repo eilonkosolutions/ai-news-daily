@@ -11,6 +11,18 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 9 בדצמבר</title>
+      <description>בפרק היום (9 בדצמבר):
+• עדכון: Anthropic אוסרת על כל משתמשי Claude, כולל חוקרי אבטחה מאומתים, לפתח מתקפות חדשות על הצפנה נפוצה
+• ארצות הברית מגישה כתב אישום נגד מנהל סיני בחשד להעברת שרתי Nvidia לסין עבור Megaspeed
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-09.mp3" length="1509356" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 8 בדצמבר</title>
       <description>בפרק היום (8 בדצמבר):
 • עדכון: מניית Nvidia צונחת בכ-6% עם חשיפת פרטי התחייבות חסויה לסין, ומשקיע תובע את הדירקטוריון בשל החזרתו של Huang
@@ -340,16 +352,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-10.mp3" length="1480941" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-10</guid>
       <pubDate>Tue, 10 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 9 בנובמבר</title>
-      <description>בוקר טוב וברוכים הבאים לעדכון היומי בעולם הבינה המלאכותית, לתאריך יום שני, תשעה בנובמבר, אלפיים עשרים ושש.
-
-האתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-09.mp3" length="473709" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
