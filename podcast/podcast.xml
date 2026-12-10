@@ -11,6 +11,19 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 10 בדצמבר</title>
+      <description>בפרק היום (10 בדצמבר):
+• עדכון: Nvidia מגישה את הדוח הרבעוני שהתעכב, חושפת חקירות של ה-SEC, משרד המשפטים, משרד המסחר ומדינות, ומקצצת את שכרו של Jensen Huang לדולר אחד
+• הכנסות שבבי ה-AI של Broadcom זינקו ב-245% ל-22.3 מיליארד דולר, והחברה מעלה את תחזית ה-AI שלה ל-2027 ל-125 מיליארד דולר
+• Nscale משהה את הבנייה של קמפוס ה-AI שלה במערב וירג'יניה עבור Anthropic ומבטלת את עסקת Anyscale בשווי 1.65 מיליארד דולר על רקע מצוקת מזומנים
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-10.mp3" length="1630508" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 9 בדצמבר</title>
       <description>בפרק היום (9 בדצמבר):
 • עדכון: Anthropic אוסרת על כל משתמשי Claude, כולל חוקרי אבטחה מאומתים, לפתח מתקפות חדשות על הצפנה נפוצה
@@ -341,17 +354,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-11.mp3" length="843117" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-11</guid>
       <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 10 בנובמבר</title>
-      <description>בפרק היום (10 בנובמבר):
-• Anthropic משיקה את Claude Fable 5.2 ו-Mythos 5.2, עם ציוני שיא חדשים בקוד ובמדע
-
-כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-10.mp3" length="1480941" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-10</guid>
-      <pubDate>Tue, 10 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
