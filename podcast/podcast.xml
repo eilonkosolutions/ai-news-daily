@@ -11,6 +11,18 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 11 בדצמבר</title>
+      <description>בפרק היום (11 בדצמבר):
+• עדכון: מניית Nvidia יורדת ביותר מ-5% ומניות ה-neocloud צונחות אחרי שהדוח שלה מזהיר מעיכובים במימון אצל השותפות
+• הכנסות TSMC בנובמבר עולות ב-63.5% לכ-17 מיליארד דולר כשהביקוש לשבבי AI נשאר חזק
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-11.mp3" length="1545836" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 10 בדצמבר</title>
       <description>בפרק היום (10 בדצמבר):
 • עדכון: Nvidia מגישה את הדוח הרבעוני שהתעכב, חושפת חקירות של ה-SEC, משרד המשפטים, משרד המסחר ומדינות, ומקצצת את שכרו של Jensen Huang לדולר אחד
@@ -344,16 +356,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-12.mp3" length="775917" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 11 בנובמבר</title>
-      <description>בוקר טוב וברוכים הבאים לעדכון היומי בעולם הבינה המלאכותית, לתאריך רביעי, אחד עשר בנובמבר, אלפיים עשרים ושש. היום יצא יום שקט, בלי התפתחויות חדשות שעברו את הרף שלנו.
-
-האתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-11.mp3" length="843117" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-11</guid>
-      <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
