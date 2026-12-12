@@ -11,6 +11,18 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 12 בדצמבר</title>
+      <description>בפרק היום (12 בדצמבר):
+• OpenAI משיקה את GPT-6.3 Astra, המודל הראשון שלה שקולט אודיו ווידאו ישירות, עם מצב מתמשך שיכול לעבוד יותר מיממה
+• עדכון: Anthropic מעלה את דירוג הסיכון הקטסטרופלי מחוסר יישור ל"נמוך" ואומרת שאינה יכולה עוד לקבוע שהסיכון ממחקר AI אוטומטי נמוך
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-12.mp3" length="1435436" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 11 בדצמבר</title>
       <description>בפרק היום (11 בדצמבר):
 • עדכון: מניית Nvidia יורדת ביותר מ-5% ומניות ה-neocloud צונחות אחרי שהדוח שלה מזהיר מעיכובים במימון אצל השותפות
@@ -346,16 +358,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-13.mp3" length="725421" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-13</guid>
       <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 12 בנובמבר</title>
-      <description>בוקר טוב וברוכים הבאים לעדכון היומי בעולם הבינה המלאכותית, לתאריך חמישי, שנים עשר בנובמבר, אלפיים עשרים ושש. גם היום יצא יום שקט, בלי התפתחויות חדשות שעברו את הרף שלנו.
-
-האתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-12.mp3" length="775917" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
