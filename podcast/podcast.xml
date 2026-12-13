@@ -11,6 +11,17 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 13 בדצמבר</title>
+      <description>בפרק היום (13 בדצמבר):
+• טראמפ מורה לסוכנויות הפדרליות להשתמש במודלי AI מתקדמים כדי לאתר ולתקן את פרצות האבטחה שלהן, אחרי גל של מתקפות מבוססות AI
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-13.mp3" length="1452140" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 12 בדצמבר</title>
       <description>בפרק היום (12 בדצמבר):
 • OpenAI משיקה את GPT-6.3 Astra, המודל הראשון שלה שקולט אודיו ווידאו ישירות, עם מצב מתמשך שיכול לעבוד יותר מיממה
@@ -348,16 +359,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-14.mp3" length="545709" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-14</guid>
       <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 13 בנובמבר</title>
-      <description>בוקר טוב וברוכים הבאים לעדכון היומי בעולם הבינה המלאכותית, לתאריך שישי, שלושה עשר בנובמבר, אלפיים עשרים ושש. גם היום יצא יום שקט, בלי התפתחויות חדשות שעברו את הרף שלנו.
-
-האתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-13.mp3" length="725421" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
