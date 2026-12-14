@@ -11,6 +11,19 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 14 בדצמבר</title>
+      <description>בפרק היום (14 בדצמבר):
+• OpenAI מפרסמת כתבי יד שנכתבו בידי AI וטוענים להוכחות של השערת abc ושל השערת רימן המורחבת, והבדיקות הממוחשבות הראשונות עוברות
+• DeepSeek מכוונת לשווי של כ-250 מיליארד דולר בהנפקה מתוכננת בשנגחאי
+• פקידים אמריקאים ומעבדות AI מובילות דנים ב"הלאמה רכה" של AI מתקדם, לפי Axios
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-14.mp3" length="1473260" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 13 בדצמבר</title>
       <description>בפרק היום (13 בדצמבר):
 • טראמפ מורה לסוכנויות הפדרליות להשתמש במודלי AI מתקדמים כדי לאתר ולתקן את פרצות האבטחה שלהן, אחרי גל של מתקפות מבוססות AI
@@ -349,16 +362,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-15.mp3" length="594285" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-15</guid>
       <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 14 בנובמבר</title>
-      <description>בוקר טוב וברוכים הבאים לעדכון היומי בעולם הבינה המלאכותית, לתאריך שבת, ארבעה עשר בנובמבר, אלפיים עשרים ושש. היום יום שקט, בלי התפתחויות חדשות שעברו את הרף שלנו.
-
-האתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-14.mp3" length="545709" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-14</guid>
-      <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
