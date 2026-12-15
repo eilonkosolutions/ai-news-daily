@@ -11,6 +11,18 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 15 בדצמבר</title>
+      <description>בפרק היום (15 בדצמבר):
+• הכנסות הענן של Oracle מזנקות ב-80% בזכות ביקוש לתשתיות AI, אך צבר החוזים שלה מצטמק לראשונה
+• Google משיקה סוכן Gemini יזום וחינמי שפועל ב-Gmail, ב-Calendar וברשת, ומשדרגת את Gemini Live
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-15.mp3" length="1551596" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 14 בדצמבר</title>
       <description>בפרק היום (14 בדצמבר):
 • OpenAI מפרסמת כתבי יד שנכתבו בידי AI וטוענים להוכחות של השערת abc ושל השערת רימן המורחבת, והבדיקות הממוחשבות הראשונות עוברות
@@ -352,16 +364,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-16.mp3" length="558381" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 15 בנובמבר</title>
-      <description>בוקר טוב וברוכים הבאים לעדכון היומי בעולם הבינה המלאכותית, לתאריך יום ראשון, חמישה עשר בנובמבר, אלפיים עשרים ושש. היום יום שקט, בלי התפתחויות חדשות שעברו את הרף שלנו.
-
-האתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-15.mp3" length="594285" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-15</guid>
-      <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
