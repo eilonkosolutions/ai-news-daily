@@ -11,6 +11,19 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 16 בדצמבר</title>
+      <description>בפרק היום (16 בדצמבר):
+• Nvidia עוצרת משלוחים לסין של ארבעה שבבי AI שעומדים בכללי הייצוא האמריקאיים
+• הפנטגון מבקש מהקונגרס כ-50 מיליארד דולר להרחבת כוח המחשוב ל-AI, כך מדווח ה-Washington Post
+• טראמפ דוחה רגולציה גלובלית של AI בפסגת ה-G20, אך אומר שידון עם שי במגבלות בטיחות ל-AI
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-16.mp3" length="1548140" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 15 בדצמבר</title>
       <description>בפרק היום (15 בדצמבר):
 • הכנסות הענן של Oracle מזנקות ב-80% בזכות ביקוש לתשתיות AI, אך צבר החוזים שלה מצטמק לראשונה
@@ -354,16 +367,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-17.mp3" length="682220" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-17</guid>
       <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 16 בנובמבר</title>
-      <description>בוקר טוב וברוכים הבאים לעדכון היומי בעולם הבינה המלאכותית, לתאריך יום שני, שישה עשר בנובמבר, אלפיים עשרים ושש. היום יום שקט, בלי התפתחויות חדשות שעברו את הרף שלנו.
-
-האתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-16.mp3" length="558381" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-16</guid>
-      <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
