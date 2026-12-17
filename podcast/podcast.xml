@@ -11,6 +11,20 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 17 בדצמבר</title>
+      <description>בפרק היום (17 בדצמבר):
+• Google מסכימה להסדר שיא של מיליארד דולר עם ה-FTC בעניין Gemini וילדים, ותאפשר לבתי ספר לכבות את ה-AI בחיפוש
+• חוקרים לשעבר ב-OpenAI וב-Anthropic טוענים בתצהירים כי המעבדות כופפו סטנדרטים של בטיחות כדי לעמוד בקצב המתחרים
+• עדכון: טראמפ אמר לשי שארה"ב מוכנה לייצא עוד שבבים לסין, לפי בייג'ינג, בעוד וושינגטון מכחישה שינוי מדיניות
+• OpenAI משיקה את Skydive, שמאפשר ל-ChatGPT להפעיל Mac בקול ובזמן אמת
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-17.mp3" length="1597100" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 16 בדצמבר</title>
       <description>בפרק היום (16 בדצמבר):
 • Nvidia עוצרת משלוחים לסין של ארבעה שבבי AI שעומדים בכללי הייצוא האמריקאיים
@@ -357,16 +371,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-18.mp3" length="1541996" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 17 בנובמבר</title>
-      <description>שלום, וברוכים הבאים לחדשות הבינה המלאכותית היומיות. היום שבע עשרה בנובמבר, אלפיים עשרים ושש.
-
-האתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-17.mp3" length="682220" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-17</guid>
-      <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
