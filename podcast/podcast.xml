@@ -11,6 +11,20 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 18 בדצמבר</title>
+      <description>בפרק היום (18 בדצמבר):
+• Micron מדווחת על רבעון שיא של 63.6 מיליארד דולר ואומרת שאספקת זיכרון ה-AI שלה ל-2027 כבר נמכרה כולה, אך המניה יורדת במסחר המאוחר
+• Anthropic במגעים ללוות כ-17 מיליארד דולר לרכישת שבבי Nvidia, לפי Bloomberg
+• Google משיקה את Gemini Titanium, מודל סייבר מוגבל שמצא יותר ממאה פרצות zero-day בבדיקות מוקדמות
+• עדכון: סנאטורים אמריקאים דורשים מדירקטוריון Nvidia להעיד בפומבי על הברחת שבבים, ומאיימים בצווי זימון
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-18.mp3" length="1601900" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 17 בדצמבר</title>
       <description>בפרק היום (17 בדצמבר):
 • Google מסכימה להסדר שיא של מיליארד דולר עם ה-FTC בעניין Gemini וילדים, ותאפשר לבתי ספר לכבות את ה-AI בחיפוש
@@ -357,20 +371,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-19.mp3" length="1461356" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 18 בנובמבר</title>
-      <description>בפרק היום (18 בנובמבר):
-• Nvidia מדווחת על רבעון שיא של 115.8 מיליארד דולר בדוח הרווחים הראשון ללא Jensen Huang
-• Jensen Huang מתפטר מתפקיד מנכ"ל Nvidia; סמנכ"לית הכספים Colette Kress מונתה למנכ"לית זמנית
-• Anthropic צפויה לתמחר הלילה הנפקה שוברת שיאים לאחר שקבעה טווח של 70–78 דולר
-• ארבעה ארגונים ללא מטרות רווח תובעים את OpenAI, Anthropic, Google, Meta ויחידת ה-AI של SpaceX בדרישה להקפיא AI חזיתי
-
-כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-18.mp3" length="1541996" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
