@@ -11,6 +11,19 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 19 בדצמבר</title>
+      <description>בפרק היום (19 בדצמבר):
+• Anthropic מודיעה שמודל ה-Opus הבא שלה יסרב לסייע במחקר אימון מקדים של מודלי שפה, צעד שלדבריה צפוי להיות לא פופולרי
+• עדכון: מתקפות סייבר הקשורות ל-AI פגעו כבר בכ-40 משרדי דמי אבטלה במדינות ארה"ב, לפי ה-Wall Street Journal
+• TSMC מאשרת מפעל שבבים בטכנולוגיית 2 ננומטר בטקסס בהשקעה של 22.6 מיליארד דולר, אתר הייצור השלישי שלה בארה"ב
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-19.mp3" length="1494380" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 18 בדצמבר</title>
       <description>בפרק היום (18 בדצמבר):
 • Micron מדווחת על רבעון שיא של 63.6 מיליארד דולר ואומרת שאספקת זיכרון ה-AI שלה ל-2027 כבר נמכרה כולה, אך המניה יורדת במסחר המאוחר
@@ -359,18 +372,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-20.mp3" length="1529324" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-20</guid>
       <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 19 בנובמבר</title>
-      <description>בפרק היום (19 בנובמבר):
-• Anthropic תמחרה את ההנפקה ב-83 דולר למניה, מעל הטווח, וגייסה 81.3 מיליארד דולר לקראת הבכורה ב-Nasdaq
-• Palo Alto Networks תרכוש את פלטפורמת המודלים הפתוחים Applied Compute תמורת 4.5 מיליארד דולר
-
-כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-19.mp3" length="1461356" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
