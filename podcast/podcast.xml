@@ -11,6 +11,17 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 20 בדצמבר</title>
+      <description>בפרק היום (20 בדצמבר):
+• Google משיקה את Gemini Helium, מודל מהיר לעומסים גבוהים שלדבריה משתווה ל-Gemini Hydrogen עם יותר מ-40% פחות טוקני פלט
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-20.mp3" length="1473452" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 19 בדצמבר</title>
       <description>בפרק היום (19 בדצמבר):
 • Anthropic מודיעה שמודל ה-Opus הבא שלה יסרב לסייע במחקר אימון מקדים של מודלי שפה, צעד שלדבריה צפוי להיות לא פופולרי
@@ -359,19 +370,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-21.mp3" length="1515692" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-21</guid>
       <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 20 בנובמבר</title>
-      <description>בפרק היום (20 בנובמבר):
-• מניית Anthropic נפתחה 34% מעל מחיר ההנפקה בבכורה ב-Nasdaq ונסגרה בעלייה של 17%, בזמן שהשוק הרחב ירד
-• ארה"ב מחייבת רישיונות לשבבי AI לחמש מדינות וסוגרת את פרצת הגישה מרחוק של סין
-• Isomorphic Labs מגייסת 5 מיליארד דולר בסבב C כדי לקדם תרופות שתוכננו ב-AI לניסויים בבני אדם
-
-כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-20.mp3" length="1529324" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-20</guid>
-      <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
