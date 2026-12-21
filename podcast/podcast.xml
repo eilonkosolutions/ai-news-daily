@@ -11,6 +11,18 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 21 בדצמבר</title>
+      <description>בפרק היום (21 בדצמבר):
+• Anthropic מצטרפת היום ל-Nasdaq-100 אחרי שנסגרה לראשונה מעל שווי שוק של 2 טריליון דולר
+• עדכון: התוכנית של Anthropic לחסום מחקר אימון מקדים של LLM במודל ה-Opus הבא שלה מעוררת חרם מפתחים וביקורת בתעשייה
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-21.mp3" length="1528748" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 20 בדצמבר</title>
       <description>בפרק היום (20 בדצמבר):
 • Google משיקה את Gemini Helium, מודל מהיר לעומסים גבוהים שלדבריה משתווה ל-Gemini Hydrogen עם יותר מ-40% פחות טוקני פלט
@@ -358,18 +370,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-22.mp3" length="1557164" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-22</guid>
       <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 21 בנובמבר</title>
-      <description>בפרק היום (21 בנובמבר):
-• TSMC משעה חלק מההזמנות המתקדמות של מתכנני שבבים סיניים עם כניסת כלל אמריקאי חדש לתוקף
-• OpenAI משיקה את GPT-6.2 Astra ו-Sol, המודל הראשון שלה שדורג "High" בשיפור עצמי של AI
-
-כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-21.mp3" length="1515692" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-21</guid>
-      <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
