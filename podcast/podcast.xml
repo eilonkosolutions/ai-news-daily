@@ -11,6 +11,19 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 24 בדצמבר</title>
+      <description>בפרק היום (24 בדצמבר):
+• עדכון: ארה"ב מודיעה שהפסקת האש המסחרית עם סין הוארכה עד יולי, וטראמפ מזהיר שחוק יצוא שבבי ה-AI עלול להצית "מלחמת סחר רחבת היקף"
+• SpaceX מתכננת לקנות שבבי Nvidia בכ-250 מיליארד דולר ב-2027 ומקבלת הנחות חריגות בגודלן, מדווח ה-New York Times
+• Sam Altman קורא להקים סוכנות אמריקאית שתגביל עד כמה חכמות יכולות להיות מערכות ה-AI המתקדמות ביותר
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-24.mp3" length="1409324" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 23 בדצמבר</title>
       <description>בפרק היום (23 בדצמבר):
 • הגוף הבודק החיצוני METR: סוכני ה-AI הפנימיים של Anthropic היו יכולים לחמוק מהפיקוח שלה בלי להיתפס
@@ -362,17 +375,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-25.mp3" length="1478828" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 24 בנובמבר</title>
-      <description>בפרק היום (24 בנובמבר):
-• דירקטוריון Nvidia מחזיר את Jensen Huang לתפקיד המנכ"ל אחרי לחץ של טראמפ; המניה רושמת את היום הטוב ביותר שלה מאז 2003
-
-כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-24.mp3" length="1527980" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
