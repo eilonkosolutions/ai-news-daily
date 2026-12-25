@@ -11,6 +11,16 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 25 בדצמבר</title>
+      <description>שלום לכולם, וברוכים הבאים לחדשות הבינה המלאכותית היומיות. היום יום שישי, עשרים וחמישה בדצמבר, ויש לנו שלוש התפתחויות מהיממה האחרונה.
+
+האתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-25.mp3" length="1460780" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 24 בדצמבר</title>
       <description>בפרק היום (24 בדצמבר):
 • עדכון: ארה"ב מודיעה שהפסקת האש המסחרית עם סין הוארכה עד יולי, וטראמפ מזהיר שחוק יצוא שבבי ה-AI עלול להצית "מלחמת סחר רחבת היקף"
@@ -363,18 +373,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-26.mp3" length="1545452" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 25 בנובמבר</title>
-      <description>בפרק היום (25 בנובמבר):
-• ארה"ב מכניסה לרשימה השחורה את החברה הבת של Alibaba בסינגפור ואת לקוחת Nvidia ‏Megaspeed בשל סיכון להסטת שבבי AI
-• מניות השבבים מוחקות חלק גדול מהזינוק של Huang; ‏AMD יורדת 9% אחרי רישום 337 מיליון מניות הקשורות לכתבי האופציה של OpenAI ו-Meta
-
-כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-25.mp3" length="1478828" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
