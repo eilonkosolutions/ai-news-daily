@@ -11,10 +11,23 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
-      <title>חדשות בינה מלאכותית יומיות — 25 בדצמבר</title>
-      <description>שלום לכולם, וברוכים הבאים לחדשות הבינה המלאכותית היומיות. היום יום שישי, עשרים וחמישה בדצמבר, ויש לנו שלוש התפתחויות מהיממה האחרונה.
+      <title>חדשות בינה מלאכותית יומיות — 26 בדצמבר</title>
+      <description>שלום לכולם, וברוכים הבאים לחדשות הבינה המלאכותית היומיות. היום שבת, עשרים ושישה בדצמבר, ויש לנו שלוש התפתחויות מהיממה האחרונה.
 
 האתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-26.mp3" length="1478828" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>חדשות בינה מלאכותית יומיות — 25 בדצמבר</title>
+      <description>בפרק היום (25 בדצמבר):
+• עדכון: טראמפ אומר שיחתום על חוק יצוא שבבי ה-AI, וסינגפור מכינה כתב אישום בפרשת הברחת שבבי Nvidia
+• ניו יורק מאשרת אחד מחוקי מרכזי הנתונים המחמירים בארה"ב: הקפאת מתקנים גדולים חדשים וסוף להטבות המס
+• בית משפט בהולנד אוסר על מכירת המשקפיים החכמים של Meta ועל אימון AI בצילומים של תושבי המדינה
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
 את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-25.mp3" length="1460780" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-12-25</guid>
@@ -361,18 +374,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-27.mp3" length="1444460" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 26 בנובמבר</title>
-      <description>בפרק היום (26 בנובמבר):
-• מאמר טרום-פרסום של OpenAI טוען שמעריך כפל המטריצות הוא בדיוק 9/4
-• עדכון: גל המכירות ב-AI דוחף לרגע את Nasdaq 100 אל סף שוק דובי לפני שקונים בירידות נכנסים
-
-כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-26.mp3" length="1545452" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
