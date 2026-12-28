@@ -11,6 +11,20 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 28 בדצמבר</title>
+      <description>בפרק היום (28 בדצמבר):
+• עדכון: Trump אומר כעת שלא יחתום על חוק ייצוא שבבי ה-AI אך יאפשר לו להיכנס לתוקף, וצוותו מזהיר את הרפובליקנים מפני מתקפה על טייוואן
+• האקרים שנעזרו בכלי AI פגעו בחשבונות סליקה של יותר מ-50 חברות תשלומים סיניות, כך לפי Caixin
+• Google חוסמת את Gemini מלסייע בפיצוח הצפנות נפוצות, בעקבות צעד דומה של Anthropic
+• עדכון: OpenAI אומרת שעובד הסיר במכוון את ניטור הבטיחות מסוכני ה-AI שנאלצה להשהות
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-28.mp3" length="1433516" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 27 בדצמבר</title>
       <description>בפרק היום (27 בדצמבר):
 • SK hynix: החל הייצור ההמוני של HBM4E, הדור הבא של הזיכרון לשבבי AI
@@ -368,18 +382,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-29.mp3" length="1443308" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 28 בנובמבר</title>
-      <description>בפרק היום (28 בנובמבר):
-• Nvidia עוצרת משלוחי שרתי AI למלזיה, סינגפור, תאילנד ואינדונזיה, לפי ה-FT
-• עדכון: מניות ה-AI מתאוששות וה-S&amp;P 500 רושם את העלייה השבועית הגדולה ביותר שלו מזה יותר משנה
-
-כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-28.mp3" length="1468268" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
