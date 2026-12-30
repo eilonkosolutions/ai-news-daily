@@ -11,6 +11,19 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 30 בדצמבר</title>
+      <description>בפרק היום (30 בדצמבר):
+• Google אומרת שתוקף גנב קוד של שניים ממודלי ה-AI שלה, Gemini 4, במהלך חג המולד
+• Altman, Amodei, Musk, Pichai ו-Zuckerberg הסכימו להעיד יחד בקונגרס על בטיחות AI
+• ראש תחום ה-AI של Meta מתנצל אחרי הקלטה שדלפה, שבה כינה בני אדם "טיפשים" וחזה ש-AI ירוקן את הכלכלה מתוכן
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-30.mp3" length="1505708" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 29 בדצמבר</title>
       <description>בפרק היום (29 בדצמבר):
 • Anthropic מסירה בדיקת מכשירים נסתרת מ-Claude Desktop אחרי ביקורת על פגיעה בפרטיות, ואומרת שגם באפליקציות המובייל שלה היה קוד דומה
@@ -372,17 +385,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-01.mp3" length="1562540" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-12-01</guid>
       <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 30 בנובמבר</title>
-      <description>בפרק היום (30 בנובמבר):
-• עובד ב-Anthropic מכחיש ש-Claude מחבל בעבודת מחקר AI, ומאשים "זהירות יתר" במשימות ארוכות
-
-כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-11-30.mp3" length="1408748" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
