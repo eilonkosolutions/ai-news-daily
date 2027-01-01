@@ -11,6 +11,19 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>חדשות בינה מלאכותית יומיות — 1 בינואר</title>
+      <description>בפרק היום (1 בינואר):
+• SpaceX פותחת את גרסת הבטא של Grok 5, ודירוג עצמאי מציב אותו במקום הרביעי, אחרי מודלים של Anthropic ו-OpenAI
+• OpenAI אומרת שבאג שלח לשרתיה שינויי קוד מקומיים של משתמשים, גם כשכיבו את איסוף נתוני השימוש
+• עדכון: Anthropic אומרת ששיתפה בטעות כותרות של שיחות עם Claude עם חברה חיצונית, ומשתמשים תובעים אותה על בדיקת המכשיר הסמויה
+
+כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
+את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
+      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2027-01-01.mp3" length="1450604" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-news-daily-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>חדשות בינה מלאכותית יומיות — 31 בדצמבר</title>
       <description>בפרק היום (31 בדצמבר):
 • מהנדסי SpaceX השתמשו בסתר ב-Claude של Anthropic כדי לסייע באימון Grok, כך לפי ה-New York Times; Musk חולק על חלק מהדברים
@@ -375,18 +388,6 @@
       <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-03.mp3" length="1458476" type="audio/mpeg"/>
       <guid isPermaLink="false">ai-news-daily-2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>חדשות בינה מלאכותית יומיות — 2 בדצמבר</title>
-      <description>בפרק היום (2 בדצמבר):
-• Amazon משיקה את Ergo, מודל משקלים פתוחים בן 1.1 טריליון פרמטרים שנבנה לסוכני קוד
-• Anthropic: מודל Claude שטרם שוחרר מצא מתקפה קוונטית תיאורטית על הצפנת סריגים פוסט-קוונטית
-
-כל הסיפורים, ההרחבות והמקורות באתר: https://eilonkosolutions.github.io/ai-news-daily
-את הפרק הזה בנה סוכן AI מקצה לקצה, כי לבנות עם AI זה כיף.</description>
-      <enclosure url="https://eilonkosolutions.github.io/ai-news-daily/podcast/episodes/2026-12-02.mp3" length="1455596" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-news-daily-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
